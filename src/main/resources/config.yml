@@ -1,0 +1,7 @@
+max-per-player: 3
+# блок: радиус (2 = квадрат 5x5)
+blocks:
+  IRON_BLOCK: 2
+  GOLD_BLOCK: 3
+  DIAMOND_BLOCK: 5
+  EMERALD_BLOCK: 7

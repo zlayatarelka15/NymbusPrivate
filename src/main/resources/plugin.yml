@@ -1,0 +1,11 @@
+name: Privat
+version: '1.0'
+main: me.privat.Privat
+api-version: '1.21'
+commands:
+  privat:
+    description: Приваты
+    usage: "/privat info | /privat add <ник> | /privat remove <ник>"
+permissions:
+  privat.admin:
+    default: op
